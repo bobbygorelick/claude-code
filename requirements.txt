@@ -1,0 +1,25 @@
+# PDF to Natural Speech Application - Dependencies
+
+# PDF Processing
+PyPDF2>=3.0.0
+
+# Google Cloud Text-to-Speech (for speech synthesis)
+google-cloud-texttospeech>=2.16.0
+
+# Google Generative AI (for AI-powered text cleaning with Gemini)
+google-generativeai>=0.3.0
+
+# Audio Processing
+pydub>=0.25.1
+
+# Protocol Buffers (compatibility for Google APIs)
+protobuf>=3.20.0,<5.0.0
+
+# Additional utilities
+setuptools>=65.0.0
+
+# Note: FFmpeg is required for audio processing but must be installed separately
+# Installation instructions:
+#   - macOS: brew install ffmpeg
+#   - Ubuntu/Debian: sudo apt-get install ffmpeg
+#   - Windows: Download from https://ffmpeg.org/download.html
